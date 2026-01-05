@@ -1,0 +1,45 @@
+# ----------------------------
+# R session & history files
+# ----------------------------
+.RData
+.Rhistory
+.Rproj.user/
+
+# ----------------------------
+# Shiny deployment artifacts
+# ----------------------------
+rsconnect/
+
+# ----------------------------
+# Generated outputs
+# ----------------------------
+*.html
+*.pdf
+*.log
+
+# ----------------------------
+# Model artifacts (optional)
+# ----------------------------
+models/
+*.h5
+*.keras
+*.ckpt
+
+# ----------------------------
+# Python / TensorFlow artifacts
+# ----------------------------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ----------------------------
+# OS / Editor files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Secrets / credentials
+# ----------------------------
+.env
